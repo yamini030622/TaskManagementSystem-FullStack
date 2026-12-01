@@ -1,0 +1,25 @@
+# Dependencies and build output
+**/node_modules/
+**/target/
+**/dist/
+
+# Local environment and credentials
+**/.env
+**/.env.*
+!**/.env.example
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+**/firebase-adminsdk*.json
+
+# Local Git backups
+**/.git_backup
+
+# IDE, logs, and OS files
+.idea/
+.vscode/
+*.iml
+*.log
+.DS_Store
+Thumbs.db

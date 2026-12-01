@@ -1,0 +1,53 @@
+# Task Management Database Design
+
+## User
+
+| Field | Type |
+|---------|---------|
+| id | BIGINT |
+| name | VARCHAR(100) |
+| email | VARCHAR(100) |
+| password | VARCHAR(255) |
+| role | VARCHAR(20) |
+| createdAt | TIMESTAMP |
+
+## Task
+
+| Field | Type |
+|---------|---------|
+| id | BIGINT |
+| title | VARCHAR(255) |
+| description | TEXT |
+| priority | VARCHAR(20) |
+| status | VARCHAR(20) |
+| dueDate | DATE |
+| createdAt | TIMESTAMP |
+| updatedAt | TIMESTAMP |
+| userId | BIGINT |
+
+## Comment
+
+| Field | Type |
+|---------|---------|
+| id | BIGINT |
+| message | TEXT |
+| createdAt | TIMESTAMP |
+| taskId | BIGINT |
+| userId | BIGINT |
+
+## Team
+
+| Field | Type |
+|---------|---------|
+| id | BIGINT |
+| name | VARCHAR(100) |
+| description | VARCHAR(255) |
+| createdAt | TIMESTAMP |
+
+## TeamMember
+
+| Field | Type |
+|---------|---------|
+| id | BIGINT |
+| teamId | BIGINT |
+| userId | BIGINT |
